@@ -1,5 +1,7 @@
 FROM ubuntu:24.04
 
+LABEL org.opencontainers.image.source https://github.com/beezy-dev/smb
+
 ENV DEBIAN_FRONTEND=noninteractive
 
 RUN set -eu && \
